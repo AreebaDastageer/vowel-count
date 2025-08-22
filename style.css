@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(142, 115, 83);
+}
+.container{
+    margin-top: 100px;
+    margin-left: 300px;
+    height: 380px;
+    color: black;
+    background-color: bisque;
+    margin-right: 300px;
+    border-radius: 10px;
+}
+.vowelcount{
+    
+    color: black;
+    padding-left: 200px;
+    height: 70px;
+    padding-top: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-weight: bolder;
+   font-size: 23px;
+  
+}
+.box{
+    background-color:rgb(37, 32, 26);;
+    color: white;
+    height: 250px;
+    margin-left: 30px;
+    margin-right: 30px;
+    border-radius: 10px;
+    
+}
+/* .input{
+    background-color: rgb(37, 32, 26);
+    color:white;
+    padding-left: 200px;
+    font-size:25px;
+    padding-top: 30px;
+    height: 30px;
+   
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+padding-bottom: 30px;
+} */
+.button{
+    margin-left: 430px;
+    margin-top: 20px;
+    
+}
+.button button{
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: burlywood;
+}
+.button button:hover{
+    background-color:rgb(84, 57, 21) ;
+}
+
+
+.word{
+    font-size: 40px;
+    padding-left: 180px;
+    padding-top: 30px;
+}
+.userinput{
+    font-size: 30px;
+    margin-left: 100px;
+    width: 430px;
+    margin-top: 7px;
+    border-radius: 10px;
+}
+.countresult{
+    padding-left: 50px;
+}
+.result{
+    font-size: 25px;
+}
+.resultbox{
+    font-size: 20px;
+    width: 190px;
+    height: 20px;
+}
